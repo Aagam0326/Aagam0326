@@ -1,14 +1,6 @@
 # Hi, I'm Aagam 👋
 
-## Introduction
-
-I'm a student working toward a career as a **Data Analyst / Data Scientist**. I like turning raw data into clear, honest insights — and I'm building a portfolio of real, end-to-end projects rather than tutorial-following.
-
-## About me
-
-- Studying at Ganpat University
-- Focused on Python, SQL, and machine learning / modeling
-- Currently building out a portfolio aimed at data analyst / data scientist internships and jobs
+I'm a Computer Science student at Ganpat University, looking for **Data Analyst** roles and growing toward data science. I use Python, SQL and machine learning to build end-to-end projects that turn raw data into clear, honest insights.
 
 ## What I work with
 
@@ -31,20 +23,17 @@ I'm a student working toward a career as a **Data Analyst / Data Scientist**. I 
 
 ## Projects
 
-### 🗄️ [Customer & Sales Analytics — SQL + Olist E-Commerce](https://github.com/Aagam0326/SQL-customer-sales-analytics)
-A SQL-driven analysis of ~100K real Brazilian e-commerce orders on PostgreSQL, answering 8 business questions — RFM customer segmentation, cohort retention, seller performance ranking, and delivery-delay impact on reviews — using joins, CTEs, and window functions. Includes a query-optimization example with `EXPLAIN ANALYZE` before/after indexing, plus a Python/Matplotlib layer for visualizing the results.
+### 🗄️ [Customer & Sales Analytics: SQL + Olist E-Commerce](https://github.com/Aagam0326/SQL-customer-sales-analytics)
+A PostgreSQL analysis of ~100K real Brazilian e-commerce orders answering 8 business questions, including RFM customer segmentation, cohort retention, seller ranking and the effect of delivery delays on reviews. Uses joins, CTEs and window functions, validates indexing with `EXPLAIN ANALYZE`, and charts results in Matplotlib.
 
 ### ✈️ [Airline Delay Prediction System](https://github.com/Aagam0326/Airline_Delay_Prediction)
-An XGBoost classifier predicting whether a flight will be delayed, using carrier, route, scheduled departure time, distance, and day-of-week features — with an interactive Streamlit app for live predictions. Currently at 72% accuracy; actively working on improving precision/recall for the delayed class through imbalance handling, with SHAP explainability planned next.
-
-### 📊 Sales Performance Analysis & Forecasting *(in progress)*
-An end-to-end sales analytics project covering data cleaning, exploratory analysis, KPI visualization, and forecasting, with an additional model and SHAP-based interpretability planned. Repo coming soon.
+An XGBoost classifier that predicts flight delays from carrier, route, scheduled departure, distance and day of week, with a Streamlit app for live predictions. Using class-imbalance weighting, it reaches 72% accuracy and 58% recall on delayed flights. Next: better precision and recall, plus SHAP explainability.
 
 ## Currently
 
-- 🔧 Improving precision/recall on the "Delayed" class in the Airline Delay Prediction model
-- 📊 Building out the Sales Performance Analysis & Forecasting project
-- 🎯 Applying for data analyst / data scientist internships
+- 🔧 Improving delay prediction and adding SHAP explanations
+- 📊 Building a Sales Performance Analysis & Forecasting project
+- 🎯 Applying for data analyst and data science internships
 
 ## Connect with me
 
